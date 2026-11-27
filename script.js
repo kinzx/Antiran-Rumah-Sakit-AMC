@@ -4,7 +4,7 @@
 // ============================================================
 
 // ---- CONFIGURATION ----
-const ANTRIAN_DATA_URL = 'https://infoantrian.rsamcmuhammadiyah.com/antrian/getAntrianbyunit';
+const ANTRIAN_DATA_URL = 'https://antiran-rumah-sakit-amc-production.up.railway.app/proxy-test.php';
 const REFRESH_INTERVAL_MS = 15000; // 15 seconds
 let refreshTimer = null;
 let antrianData = [];
