@@ -4,7 +4,7 @@
 // ============================================================
 
 // ---- CONFIGURATION ----
-const ANTRIAN_DATA_URL = 'proxy-test.php';
+const ANTRIAN_DATA_URL = 'https://infoantrian.rsamcmuhammadiyah.com/antrian/getAntrianbyunit';
 const REFRESH_INTERVAL_MS = 15000; // 15 seconds
 let refreshTimer = null;
 let antrianData = [];
